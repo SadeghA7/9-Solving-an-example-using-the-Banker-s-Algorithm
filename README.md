@@ -2,7 +2,7 @@
 ## Solving an example of the Banker's Algorithm for 5 processes and 4 resources.
 
 
----
+
 Author
 ---
 Sadegh Azodi
